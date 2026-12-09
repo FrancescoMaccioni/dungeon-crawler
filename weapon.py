@@ -1,6 +1,6 @@
 class Weapon:
+    """A weapon with a name and a maximum damage; immutable once created."""
     def __init__(self, name, max_damage):
-        """A weapon with a name and a maximum damage; immutable once created."""
         if not isinstance(name, str):
             raise TypeError("Weapon name must be a string.")
         if not isinstance(max_damage, int) or isinstance(max_damage, bool):
